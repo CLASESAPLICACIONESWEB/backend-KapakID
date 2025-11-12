@@ -1,0 +1,1 @@
+using KapakID.Domain.Alerts; namespace KapakID.Application.Alerts; public record AlertDto(Guid Id, string UserId, AlertType Type, string Message, bool Read);

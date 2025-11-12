@@ -1,0 +1,6 @@
+@backend_KapakID_HostAddress = http://localhost:5174
+
+GET {{backend_KapakID_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?><root>
+  <data name="invalid_credentials" xml:space="preserve"><value>Invalid credentials</value></data>
+  <data name="username_taken" xml:space="preserve"><value>Username already taken</value></data>
+</root>

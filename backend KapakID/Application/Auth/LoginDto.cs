@@ -1,0 +1,1 @@
+namespace KapakID.Application.Auth; public record LoginDto(string Username, string Password);

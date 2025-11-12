@@ -1,0 +1,1 @@
+using KapakID.Domain.Documents; namespace KapakID.Application.Documents; public record DocumentDto(Guid Id, string OwnerUserId, DocumentType Type, string Number, DateTime? ExpirationDate, bool Verified);

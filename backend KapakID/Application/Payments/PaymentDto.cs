@@ -1,0 +1,1 @@
+using KapakID.Domain.Payments; namespace KapakID.Application.Payments; public record PaymentDto(Guid Id, string UserId, decimal Amount, PaymentMethod Method, string? Reference);
