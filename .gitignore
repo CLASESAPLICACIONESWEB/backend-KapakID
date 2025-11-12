@@ -1,0 +1,13 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+# Logs
+*.log
+# Secretos / configs locales
+appsettings.Development.json
+appsettings.Local.json
+*.Secrets.json
